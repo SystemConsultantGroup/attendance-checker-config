@@ -14,4 +14,4 @@ patches:
     name: attendance-checker-be-ingress
 images:
 - name: scgskku/attendance-checker-be-dev
-  newTag: 43231f4d801bffd3459848135b1590c9ed37c420-46682578128-1
+  newTag: fc4cae0e4336577b3308916d9270bd3ed9730248-46878976673-1
